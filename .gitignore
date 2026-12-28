@@ -1,0 +1,25 @@
+# Compiled Java files
+*.class
+
+# External libraries
+*.jar
+
+# Sensitive configuration files
+.env
+.env.*
+config.properties
+*.log
+
+# IDE files
+.idea/
+.vscode/
+nbproject/private/
+
+# Build folders
+build/
+target/
+out/
+
+# Windows system files
+Thumbs.db
+Desktop.ini
