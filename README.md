@@ -124,3 +124,21 @@ java -cp ".;mysql-connector-j-26.10.0.jar" InventoryManagement
 Computer Science Student | Aspiring Software Engineer
 
 [GitHub Profile](https://github.com/manoharvallepu)
+
+## Application Screenshots
+
+### Main Menu
+
+![Main Menu](main-menu.png)
+
+### Product Inventory
+
+![Product Inventory](product-inventory.png)
+
+### Sales History
+
+![Sales History](sales-history.png)
+
+### Total Revenue
+
+![Total Revenue](total-revenue.png)
