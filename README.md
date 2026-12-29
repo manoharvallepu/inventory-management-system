@@ -133,7 +133,7 @@ Computer Science Student | Aspiring Software Engineer
 
 ### Product Inventory
 
-![Product Inventory](product-inventory.png)
+![Product Inventory](product-inventory.png?v=2)
 
 ### Sales History
 
